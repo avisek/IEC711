@@ -1,0 +1,11 @@
+Preamp: -5.9 dB
+Filter 1: ON LSC Fc 20 Hz Gain 5.94 dB Q 0.567
+Filter 2: ON PK Fc 158 Hz Gain -4.31 dB Q 0.736
+Filter 3: ON PK Fc 346 Hz Gain -2.60 dB Q 0.795
+Filter 4: ON PK Fc 1432 Hz Gain 0.49 dB Q 1.531
+Filter 5: ON PK Fc 2567 Hz Gain 3.71 dB Q 1.235
+Filter 6: ON PK Fc 3918 Hz Gain -2.89 dB Q 1.679
+Filter 7: ON PK Fc 6942 Hz Gain 2.06 dB Q 1.850
+Filter 8: ON HSC Fc 6963 Hz Gain 1.03 dB Q 1.090
+Filter 9: ON PK Fc 10543 Hz Gain 1.20 dB Q 3.846
+Filter 10: ON PK Fc 13864 Hz Gain -1.72 dB Q 2.605
